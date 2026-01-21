@@ -1,0 +1,6 @@
+[submodule "flutter-app"]
+	path = flutter-app
+	url = https://github.com/anugrahnm/memory_fyp_flutter.git
+[submodule "react-native-app"]
+	path = react-native-app
+	url = https://github.com/anugrahnm/memory-fyp-rn.git
